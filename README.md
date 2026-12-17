@@ -1,4 +1,4 @@
-## Hi there 👋
+## Привет всем, меня зовет Саша 👋
 ### 🛠️ Технологии и инструменты
 
 ![My Skills](https://skillicons.dev/icons?i=js,ts,react,redux,html,css,vite,git&perline=8)
