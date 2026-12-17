@@ -6,7 +6,7 @@
 - 🤝 Хочу найти команду, в которой смогу расти и приносить пользу общему делу.
 ### 🛠️ Технологии и инструменты
 ![My Skills](https://skillicons.dev/icons?i=js,ts,react,redux,html,css,vite,git&perline=8)
-### My Contacts
+### ✉️ My Contacts
 <a href="https://t.me/Al_D9270" target="_blank">
   <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="32" height="32" alt="Telegram">
 </a>
